@@ -1,0 +1,14 @@
+C:\Users\Администратоp\Desktop\masha\z7\ConsoleApp7\bin\Debug\net8.0\ConsoleApp7.exe
+C:\Users\Администратоp\Desktop\masha\z7\ConsoleApp7\bin\Debug\net8.0\ConsoleApp7.deps.json
+C:\Users\Администратоp\Desktop\masha\z7\ConsoleApp7\bin\Debug\net8.0\ConsoleApp7.runtimeconfig.json
+C:\Users\Администратоp\Desktop\masha\z7\ConsoleApp7\bin\Debug\net8.0\ConsoleApp7.dll
+C:\Users\Администратоp\Desktop\masha\z7\ConsoleApp7\bin\Debug\net8.0\ConsoleApp7.pdb
+C:\Users\Администратоp\Desktop\masha\z7\ConsoleApp7\obj\Debug\net8.0\ConsoleApp7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Администратоp\Desktop\masha\z7\ConsoleApp7\obj\Debug\net8.0\ConsoleApp7.AssemblyInfoInputs.cache
+C:\Users\Администратоp\Desktop\masha\z7\ConsoleApp7\obj\Debug\net8.0\ConsoleApp7.AssemblyInfo.cs
+C:\Users\Администратоp\Desktop\masha\z7\ConsoleApp7\obj\Debug\net8.0\ConsoleApp7.csproj.CoreCompileInputs.cache
+C:\Users\Администратоp\Desktop\masha\z7\ConsoleApp7\obj\Debug\net8.0\ConsoleApp7.dll
+C:\Users\Администратоp\Desktop\masha\z7\ConsoleApp7\obj\Debug\net8.0\refint\ConsoleApp7.dll
+C:\Users\Администратоp\Desktop\masha\z7\ConsoleApp7\obj\Debug\net8.0\ConsoleApp7.pdb
+C:\Users\Администратоp\Desktop\masha\z7\ConsoleApp7\obj\Debug\net8.0\ConsoleApp7.genruntimeconfig.cache
+C:\Users\Администратоp\Desktop\masha\z7\ConsoleApp7\obj\Debug\net8.0\ref\ConsoleApp7.dll
